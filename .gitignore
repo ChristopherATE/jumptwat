@@ -1,0 +1,6 @@
+# Files git should leave out of GitHub
+__pycache__/
+*.pyc
+.DS_Store
+# The font zips (the game only needs assets/fonts)
+assets/downloads/
